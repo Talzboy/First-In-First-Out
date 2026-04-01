@@ -1,0 +1,12 @@
+{
+  "name": "printer-queue-simulation",
+  "version": "1.0.0",
+  "description": "A simulation of a printer queue using JavaScript",
+  "main": "printerQueue.js",
+  "scripts": {
+    "start": "node printerQueue.js"
+  },
+  "keywords": ["queue", "simulation", "printer"],
+  "author": "",
+  "license": "ISC"
+}
